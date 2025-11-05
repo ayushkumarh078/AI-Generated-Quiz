@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Quiz Website Login</title>
+    <link rel="stylesheet" href="Login.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img src="quizora.png" alt="Quizora Logo - Take the Quiz Challenge" />
+      </div>
+      <h1>Quizora</h1>
+    </header>
+
+    <div class="login-container">
+      <form id="login-form" class="login-form">
+        <div class="form-group">
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username" required />
+        </div>
+        <div class="form-group">
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password" required />
+        </div>
+        <button type="submit">Login</button>
+      </form>
+
+      <p>Don't have an account? <a href="newaccount.html">Sign up here</a></p>
+    </div>
+
+    <footer>© 2024 Quizora Website | All Rights Reserved</footer>
+
+    <script>
+      document
+        .getElementById("login-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const username = document.getElementById("username").value;
+          const password = document.getElementById("password").value;
+
+          if (username && password) {
+            window.location.href = "index.html";
+          } else {
+            alert("Please enter both username and password.");
+          }
+        });
+    </script>
+  </body>
+</html>
